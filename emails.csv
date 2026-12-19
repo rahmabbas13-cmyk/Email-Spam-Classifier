@@ -1,0 +1,25 @@
+text,label
+"Congratulations you won a free prize call now",spam
+"Win money right now click this link",spam
+"Free entry in a weekly contest win cash",spam
+"You have been selected for a free gift card",spam
+"Urgent your account is suspended click here",spam
+"Claim your free iPhone now limited offer",spam
+"Earn money fast from home click now",spam
+"You won a lottery claim your prize today",spam
+"Cheap pills buy now special offer",spam
+"Get rich quick sign up for free",spam
+"Limited time offer win a free vacation",spam
+"Click here to get your free bonus",spam
+"Hey are we still meeting for lunch tomorrow",ham
+"Please send me the project report by Friday",ham
+"Mom called and asked you to call back",ham
+"Can you review my homework before class",ham
+"The meeting is scheduled for 3 PM today",ham
+"Let's go to the park this weekend",ham
+"Don't forget to bring your notebook to school",ham
+"Your order has been shipped and will arrive Monday",ham
+"Happy birthday hope you have a great day",ham
+"Can we reschedule our appointment to next week",ham
+"Here are the notes from today's class",ham
+"Please find the attached invoice for this month",ham
